@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ef">
+  <meta name="description" content="Una misión didáctica para planificar, escribir y revisar textos en 5.º de Educación General Básica.">
+  <title>Misión: escribir mejor | Lengua y Literatura</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#18332c;--muted:#61736a;--paper:#f7f5ef;--white:#fffefa;--green:#286b52;--lime:#d9edb1;--orange:#f4a65b;--line:#e3e5d9;--pink:#f9e4dd;--shadow:0 16px 44px #173b2910}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.6}a{color:var(--green)}button,input,textarea{font:inherit}button{cursor:pointer}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}.topbar{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-weight:700;letter-spacing:-.04em;font-size:19px;display:flex;gap:10px;align-items:center}.brand-mark{width:35px;height:35px;border-radius:12px;background:var(--green);color:white;display:grid;place-items:center}.topbar nav{display:flex;gap:25px;font-size:13px;font-weight:600}.topbar nav a{text-decoration:none;color:var(--muted)}.topbar nav a:hover{color:var(--green)}.tag{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:999px;background:#eaf1df;color:var(--green);font-weight:700;font-size:12px;letter-spacing:.04em;text-transform:uppercase}.hero{padding:70px 0 62px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}.hero h1{font:700 clamp(43px,6.3vw,76px)/.99 Fraunces,serif;letter-spacing:-.045em;margin:22px 0}.hero h1 em{color:var(--green);font-style:normal}.hero p{font-size:17px;color:var(--muted);max-width:560px;margin:0 0 25px}.button{display:inline-flex;text-decoration:none;border:0;background:var(--green);color:white;border-radius:12px;padding:13px 18px;font-weight:700;gap:9px;align-items:center;transition:transform .2s,background .2s}.button:hover{transform:translateY(-2px);background:#1e563f}.hero-card{background:var(--lime);border-radius:28px;min-height:330px;padding:30px;position:relative;overflow:hidden;display:flex;align-items:flex-end;box-shadow:var(--shadow)}.hero-card:before{content:"✎";position:absolute;right:32px;top:-35px;font:220px Fraunces;color:#286b5216;transform:rotate(13deg)}.note{position:relative;background:var(--white);padding:22px;border-radius:18px;width:100%;box-shadow:0 10px 30px #173b2910}.note .tiny{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);font-weight:700}.note strong{display:block;font:600 23px Fraunces,serif;margin:5px 0 12px}.note p{font-size:13px;margin:0;color:var(--muted)}.scribble{position:absolute;right:25px;top:28px;font-size:42px;transform:rotate(-12deg)}.meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.meta span{background:#ffffff9c;padding:8px 12px;border-radius:9px;font-size:12px;font-weight:600}.section{padding:58px 0}.section-head{max-width:650px;margin-bottom:28px}.eyebrow{color:var(--green);font-weight:700;text-transform:uppercase;font-size:12px;letter-spacing:.13em}.section h2{font:700 clamp(31px,4vw,45px)/1.08 Fraunces,serif;letter-spacing:-.025em;margin:8px 0 12px}.section-head p{margin:0;color:var(--muted)}.objective{background:var(--green);color:white;padding:30px;border-radius:20px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.objective p{margin:7px 0 0;color:#e0eee5}.objective h3{font:600 24px Fraunces;margin:0}.obj-kicker{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--lime);font-weight:700}.sequence{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}.step{padding:21px;background:var(--white);border:1px solid var(--line);border-radius:16px}.step-num{height:34px;width:34px;border-radius:11px;background:#eaf1df;color:var(--green);display:grid;place-items:center;font-weight:700;margin-bottom:15px}.step h3{font:600 20px Fraunces;margin:0 0 5px}.step p{font-size:13px;color:var(--muted);margin:0}.activities{background:#f0efe7}.activity-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}.activity{border-radius:18px;padding:23px;background:var(--white);border:1px solid var(--line)}.activity.wide{grid-column:1/-1}.activity-title{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}.activity h3{font:600 23px Fraunces;margin:0 0 3px}.activity .desc{font-size:13px;color:var(--muted);margin:0 0 18px}.badge{font-size:11px;font-weight:700;white-space:nowrap;border-radius:999px;padding:6px 10px;background:#fff0df;color:#8c5723}.question{border-top:1px solid var(--line);padding:12px 0}.question:first-of-type{border-top:0}.question label{display:block;font-size:13px;font-weight:600;margin-bottom:7px}.question input{border:1px solid var(--line);background:#fff;border-radius:9px;padding:10px 12px;width:100%;outline-color:var(--green)}.feedback{min-height:24px;font-size:13px;font-weight:700;margin:9px 0 0}.feedback.ok{color:#28724f}.feedback.no{color:#a74b37}.small-btn{border:0;background:var(--green);color:white;border-radius:9px;padding:10px 14px;font-weight:700;font-size:13px}.small-btn.secondary{background:#eaf1df;color:var(--green)}.tip{display:none;background:#f4f5ea;padding:12px;border-radius:10px;color:var(--muted);font-size:13px;margin-top:11px}.tip.show{display:block}.prompt{background:var(--pink);border-radius:13px;padding:15px;margin:11px 0 14px}.prompt strong{font:600 17px Fraunces}.prompt p{font-size:13px;margin:4px 0 0;color:#6f5149}.roles{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 15px}.roles span{padding:6px 10px;border-radius:999px;background:#f3f3eb;font-size:11px;font-weight:600}.draft{width:100%;min-height:140px;border:1px solid var(--line);border-radius:12px;padding:13px;resize:vertical;outline-color:var(--green)}.counter{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin:6px 0 13px}.review-list{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}.review-list label{display:flex;align-items:flex-start;gap:9px;background:#f5f5ef;border-radius:10px;padding:10px;font-size:12px}.review-list input{accent-color:var(--green);margin-top:3px}.rubric{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:19px}.rubric div{border:1px solid var(--line);border-radius:12px;padding:13px}.rubric strong{display:block;font-size:12px}.rubric span{font-size:11px;color:var(--muted)}.finish{background:var(--lime);border-radius:23px;padding:28px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}.finish h2{margin:0 0 5px}.finish p{margin:0;color:#506b57;font-size:14px}.progress{width:180px;height:10px;background:#ffffffa6;border-radius:99px;overflow:hidden;margin-top:15px}.progress span{height:100%;width:0;background:var(--green);display:block;transition:width .25s}.score{text-align:center;background:var(--white);border-radius:15px;padding:14px 22px;min-width:120px}.score b{font:700 34px Fraunces;display:block}.score small{font-size:11px;color:var(--muted)}.sources{background:#fffefa;border-top:1px solid var(--line)}.sources ol{padding-left:19px}.sources li{padding:7px 0;font-size:13px;color:var(--muted)}.sources a{overflow-wrap:anywhere}.foot{padding:25px 0 38px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:12px}.print{border:0;background:transparent;color:var(--green);font-weight:700}.toast{position:fixed;right:20px;bottom:20px;background:var(--ink);color:white;border-radius:12px;padding:12px 16px;font-size:13px;opacity:0;transform:translateY(8px);transition:.2s;pointer-events:none}.toast.show{opacity:1;transform:none}
+    @media(max-width:760px){.topbar nav{gap:12px}.topbar nav a:nth-child(2){display:none}.hero{grid-template-columns:1fr;padding:48px 0}.hero-card{min-height:260px}.objective{grid-template-columns:1fr;gap:16px}.sequence{grid-template-columns:1fr}.activity-grid{grid-template-columns:1fr}.activity.wide{grid-column:auto}.finish{grid-template-columns:1fr}.score{justify-self:start}.rubric{grid-template-columns:1fr}.foot{flex-direction:column}}
+    @media print{.topbar nav,.button,.small-btn,.print,.toast{display:none!important}body{background:white}.wrap{width:100%}.hero{padding:20px 0}.hero-card{min-height:200px}.section{padding:24px 0}.activity,.step,.objective,.finish{break-inside:avoid}}
+  </style>
+</head>
+<body>
+  <header class="wrap topbar">
+    <a class="brand" href="#inicio" aria-label="Misión escribir mejor, inicio"><span class="brand-mark">✎</span> Palabras en acción</a>
+    <nav aria-label="Navegación principal"><a href="#ruta">La ruta</a><a href="#retos">Retos</a><a href="#fuentes">Fuentes</a></nav>
+  </header>
+  <main>
+    <section class="wrap hero" id="inicio">
+      <div>
+        <span class="tag">✦ Lengua y Literatura · 5.º EGB</span>
+        <h1>Misión:<br><em>escribir</em> mejor.</h1>
+        <p>Las buenas historias se construyen paso a paso. Planifica, escribe y revisa en equipo para contar una idea que merezca ser leída.</p>
+        <a class="button" href="#retos">Empezar la misión <span aria-hidden="true">↘</span></a>
+        <div class="meta"><span>⏱ 35–45 minutos</span><span>👥 En equipos de 3–4</span><span>📝 Escritura + revisión</span></div>
+      </div>
+      <div class="hero-card" aria-label="Tarjeta con el reto de escritura">
+        <span class="scribble" aria-hidden="true">✳</span>
+        <div class="note"><span class="tiny">Tu reto de hoy</span><strong>Una historia para cuidar nuestro entorno</strong><p>Imagina una acción pequeña que mejora tu escuela o comunidad. ¡Cuéntala con claridad!</p></div>
+      </div>
+    </section>
+    <section class="wrap section" id="ruta">
+      <div class="objective"><div><span class="obj-kicker">Propósito de aprendizaje</span><h3>Ideas claras, textos que conectan.</h3></div><p>Al terminar, escribirás en equipo un texto breve y organizado, aplicarás reglas de ortografía y usarás una lista de cotejo para revisar antes de compartirlo.</p></div>
+      <div class="section-head" style="margin-top:42px"><span class="eyebrow">Una ruta sencilla</span><h2>De la idea al texto final</h2><p>Usa estas tres paradas como guía. No hay que escribir perfecto a la primera: revisar también es escribir.</p></div>
+      <div class="sequence">
+        <article class="step"><span class="step-num">01</span><h3>Planificamos</h3><p>Elegimos el mensaje, el público y las ideas principales antes de empezar el borrador.</p></article>
+        <article class="step"><span class="step-num">02</span><h3>Redactamos</h3><p>Ordenamos las ideas en párrafos y conectamos las oraciones para que se entiendan.</p></article>
+        <article class="step"><span class="step-num">03</span><h3>Revisamos</h3><p>Leemos en voz alta, buscamos mejoras y publicamos una versión que nos represente.</p></article>
+      </div>
+    </section>
+    <section class="activities section" id="retos">
+      <div class="wrap">
+        <div class="section-head"><span class="eyebrow">Zona de práctica</span><h2>Completa los retos</h2><p>Resuelve los dos desafíos rápidos y luego crea un texto con tu equipo. Tus respuestas se quedan en este dispositivo.</p></div>
+        <div class="activity-grid">
+          <article class="activity" data-quiz="1">
+            <div class="activity-title"><h3>Detectives de palabras</h3><span class="badge">Reto 1 · Ortografía</span></div>
+            <p class="desc">Completa las palabras con <b>b</b> o <b>v</b>. Escribe solo la letra que falta.</p>
+            <div class="question"><label for="q1">1. El equipo escri__ió una historia.</label><input id="q1" maxlength="1" autocomplete="off" aria-label="Letra que falta en escribió"></div>
+            <div class="question"><label for="q2">2. La __iblioteca tiene libros nuevos.</label><input id="q2" maxlength="1" autocomplete="off" aria-label="Letra que falta en biblioteca"></div>
+            <div class="question"><label for="q3">3. Cuidamos el am__iente entre todos.</label><input id="q3" maxlength="1" autocomplete="off" aria-label="Letra que falta en ambiente"></div>
+            <button class="small-btn check-quiz" type="button">Comprobar respuestas</button><p class="feedback" aria-live="polite"></p>
+            <button class="small-btn secondary hint-btn" type="button" aria-expanded="false">Pista</button><div class="tip">“Escribió” y “biblioteca” se escriben con b. “Ambiente” también lleva b antes de la i.</div>
+          </article>
+          <article class="activity" data-quiz="2">
+            <div class="activity-title"><h3>El texto en orden</h3><span class="badge">Reto 2 · Puntuación</span></div>
+            <p class="desc">¿Qué opción presenta correctamente la oración?</p>
+            <div class="question"><label for="q4">Ayer sembramos flores __ regamos las plantas y limpiamos el patio.</label><select id="q4" aria-label="Elige el signo de puntuación"><option value="">Elige una opción</option><option value=",">Coma (,)</option><option value=".">Punto (.)</option><option value="?">Signos de interrogación (¿?)</option></select></div>
+            <button class="small-btn check-quiz" type="button">Comprobar respuesta</button><p class="feedback" aria-live="polite"></p>
+            <button class="small-btn secondary hint-btn" type="button" aria-expanded="false">Pista</button><div class="tip">La oración enumera acciones relacionadas. Separa las dos primeras con una coma.</div>
+          </article>
+          <article class="activity wide">
+            <div class="activity-title"><h3>Escribimos para inspirar</h3><span class="badge">Reto 3 · Producción</span></div>
+            <p class="desc">En equipo, escriban una historia breve sobre una acción que mejora su entorno.</p>
+            <div class="prompt"><strong>La escuela que soñamos</strong><p>Un día, al llegar a la escuela, encontramos algo diferente… ¿Qué pasó? ¿Quién tuvo la idea? ¿Cómo ayudó al entorno? ¿Qué aprendió el grupo?</p></div>
+            <b style="font-size:12px">Repartan los roles para que todos participen:</b>
+            <div class="roles"><span>💡 Genera ideas</span><span>✍️ Escribe el borrador</span><span>🔎 Revisa la ortografía</span><span>🎙️ Lee y presenta</span></div>
+            <label for="draft" style="font-weight:700;font-size:13px">Borrador del equipo</label>
+            <textarea class="draft" id="draft" placeholder="Empiecen aquí. Intenten escribir entre 80 y 100 palabras…" aria-describedby="word-count"></textarea>
+            <div class="counter" id="word-count"><span id="count">0 palabras</span><span>Meta sugerida: 80–100 palabras</span></div>
+            <b style="font-size:13px">Lista de cotejo: marquen cada criterio al revisarlo</b>
+            <div class="review-list">
+              <label><input type="checkbox" class="check-item">Nuestro texto tiene un inicio, un desarrollo y un cierre.</label>
+              <label><input type="checkbox" class="check-item">Las ideas están conectadas y se entienden.</label>
+              <label><input type="checkbox" class="check-item">Revisamos mayúsculas y signos de puntuación.</label>
+              <label><input type="checkbox" class="check-item">Comprobamos la escritura de palabras dudosas.</label>
+            </div>
+            <button class="small-btn secondary" id="copy" type="button">Copiar texto</button><span class="feedback" id="copy-feedback" aria-live="polite"></span>
+            <div class="rubric" aria-label="Criterios de valoración"><div><strong>En camino</strong><span>La idea se comprende con apoyo.</span></div><div><strong>Logrado</strong><span>El texto está organizado y revisado.</span></div><div><strong>Destacado</strong><span>El texto conecta ideas y comunica con claridad.</span></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section" id="cierre">
+      <div class="finish"><div><span class="eyebrow">Cierre y valoración</span><h2>¡Misión cumplida!</h2><p>Revisen juntos lo que aprendieron. Lean su texto a otro equipo y escuchen una sugerencia para mejorarlo.</p><div class="progress" role="progressbar" aria-label="Progreso de la misión" aria-valuemin="0" aria-valuemax="7" aria-valuenow="0"><span id="bar"></span></div></div><div class="score"><b id="score">0/7</b><small>pasos completados</small></div></div>
+      <div class="section-head" style="margin:35px 0 0"><span class="eyebrow">Piensa y comparte</span><h2 style="font-size:30px">¿Qué estrategia te ayudó más?</h2><p>Completa oralmente: “Antes de publicar, me sirve ______ porque ______”.</p></div>
+    </section>
+    <section class="sources section" id="fuentes"><div class="wrap"><div class="section-head"><span class="eyebrow">Para seguir aprendiendo</span><h2>Fuentes y recursos</h2><p>Referencias del Ministerio de Educación del Ecuador. Recursos consultados para relacionar la actividad con el currículo de Lengua y Literatura y el proceso de escritura.</p></div>
+      <ol>
+        <li>Ministerio de Educación del Ecuador. (2025). <i>Currículo priorizado con énfasis en competencias comunicacionales, matemáticas, digitales y socioemocionales: Educación General Básica, subnivel Media.</i> <a href="https://educacion.gob.ec/wp-content/uploads/downloads/2025/08/Curriculo-Priorizado-EGB-Media.pdf" target="_blank" rel="noopener">https://educacion.gob.ec/wp-content/uploads/downloads/2025/08/Curriculo-Priorizado-EGB-Media.pdf</a></li>
+        <li>Ministerio de Educación del Ecuador. (s. f.). <i>Mejoro mi habilidad para escribir.</i> Recursos Educativos Digitales. <a href="https://recursos.educacion.gob.ec/red/mejoro-mi-habilidad-para-escribir/" target="_blank" rel="noopener">https://recursos.educacion.gob.ec/red/mejoro-mi-habilidad-para-escribir/</a></li>
+        <li>Ministerio de Educación del Ecuador. (s. f.). <i>Organizo para escribir.</i> Recursos Educativos Digitales. <a href="https://recursos.educacion.gob.ec/red/organizo-para-escribir/" target="_blank" rel="noopener">https://recursos.educacion.gob.ec/red/organizo-para-escribir/</a></li>
+      </ol>
+    </div></section>
+  </main>
+  <footer class="wrap foot"><span>Actividad de aprendizaje · Didáctica de Lengua y Literatura</span><span>Equipo: ____________________ · Docente: ____________________</span><button class="print" type="button" onclick="window.print()">Imprimir / guardar en PDF</button></footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script>
+    const answers={q1:'b',q2:'b',q3:'b',q4:','};
+    document.querySelectorAll('.check-quiz').forEach(button=>button.addEventListener('click',()=>{
+      const card=button.closest('[data-quiz]');let right=0,total=0;
+      card.querySelectorAll('input,select').forEach(field=>{total++;if(field.value.trim().toLowerCase()===answers[field.id])right++});
+      const feedback=card.querySelector('.feedback');feedback.className='feedback '+(right===total?'ok':'no');
+      feedback.textContent=right===total?'¡Muy bien! Respuestas correctas.':`Tienes ${right} de ${total}. Revisa la pista e inténtalo otra vez.`;
+      card.dataset.done=right===total?'true':'false';updateProgress();
+    }));
+    document.querySelectorAll('.hint-btn').forEach(button=>button.addEventListener('click',()=>{const tip=button.nextElementSibling;tip.classList.toggle('show');button.setAttribute('aria-expanded',tip.classList.contains('show'))}));
+    const draft=document.querySelector('#draft');draft.addEventListener('input',()=>{const n=draft.value.trim()?draft.value.trim().split(/\s+/).length:0;document.querySelector('#count').textContent=`${n} ${n===1?'palabra':'palabras'}`;updateProgress()});
+    document.querySelectorAll('.check-item').forEach(item=>item.addEventListener('change',updateProgress));
+    function updateProgress(){const quiz=[...document.querySelectorAll('[data-quiz]')].filter(x=>x.dataset.done==='true').length;const checks=[...document.querySelectorAll('.check-item')].filter(x=>x.checked).length;const writing=draft.value.trim().split(/\s+/).filter(Boolean).length>=20?1:0;const total=quiz+checks+writing;document.querySelector('#score').textContent=`${total}/7`;document.querySelector('#bar').style.width=`${total/7*100}%`;document.querySelector('[role="progressbar"]').setAttribute('aria-valuenow',total)}
+    const toast=document.querySelector('.toast');function notify(msg){toast.textContent=msg;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2200)}
+    document.querySelector('#copy').addEventListener('click',async()=>{if(!draft.value.trim()){document.querySelector('#copy-feedback').textContent='Escriban primero su borrador.';return}try{await navigator.clipboard.writeText(draft.value);document.querySelector('#copy-feedback').textContent='Texto copiado.'}catch{draft.select();document.execCommand('copy');document.querySelector('#copy-feedback').textContent='Texto copiado.'}});
+  </script>
+</body>
+</html>
